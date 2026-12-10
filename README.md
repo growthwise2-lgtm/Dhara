@@ -42,4 +42,6 @@ npm run build    # production files in dist/
 
 ## Deploy
 
-`npm run build`, then upload `dist/` to any static host (Vercel, Netlify, Cloudflare Pages).
+Live at https://growthwise2-lgtm.github.io/Dhara/
+
+Every push to `main` runs `.github/workflows/deploy.yml`: GitHub builds the site and publishes `dist/` to GitHub Pages (Settings → Pages → Source: GitHub Actions). The site is built for the `/Dhara/` path (see `vite.config.js`). For a custom domain or another host, build with `BASE=/ npm run build` and upload `dist/`.
