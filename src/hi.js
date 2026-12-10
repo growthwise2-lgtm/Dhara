@@ -28,6 +28,11 @@ export const HI = {
   'Flag-off at Gangotri in': 'गंगोत्री से रवानगी में',
   'days': 'दिन',
 
+  'In collaboration with': 'सहयोग में',
+  'Fit India': 'फ़िट इंडिया',
+  'Collaboration partner': 'सहयोगी साझेदार',
+  'Dhara rides in collaboration with the <b>Fit India Movement</b>.': 'धारा <b>फ़िट इंडिया मूवमेंट</b> के सहयोग से चल रही है।',
+
   // ---- stats ----
   'Expedition at a glance': 'अभियान एक नज़र में',
   'km ridden': 'किमी साइकिल',
